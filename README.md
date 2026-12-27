@@ -131,9 +131,3 @@ npm run build
 - Multi-language support beyond Python.
 - Remote GitHub/GitLab repository cloning and PR creation.
 - Multi-user authentication and role-based workspace access.
-
----
-
-## Credits
-
-Built by my brother and his project partner.
