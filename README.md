@@ -132,3 +132,9 @@ With the app running, the API reference is at <http://127.0.0.1:8000/docs>.
 - Support for languages other than Python
 - Cloning from GitHub or GitLab and opening pull requests
 - User accounts and roles
+
+---
+
+## Credits
+
+Built by my brother and his project partner.
